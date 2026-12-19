@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "DDD",
+    "DCD",
+    "DDD"
+  ],
+  "key": {
+    "D": "minecraft:diamond_block",
+    "C": "baus:gold_chest"
+  },
+  "result": {
+    "id": "baus:diamond_chest"
+  }
+}

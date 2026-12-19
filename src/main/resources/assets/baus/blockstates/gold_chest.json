@@ -1,0 +1,364 @@
+{
+  "variants": {
+    "facing=north,left=false,open=false,open_stage=0,paired=false": {
+      "model": "baus:block/gold_chest_stage0"
+    },
+    "facing=north,left=false,open=false,open_stage=1,paired=false": {
+      "model": "baus:block/gold_chest_stage0"
+    },
+    "facing=north,left=false,open=false,open_stage=2,paired=false": {
+      "model": "baus:block/gold_chest_stage0"
+    },
+    "facing=north,left=false,open=true,open_stage=0,paired=false": {
+      "model": "baus:block/gold_chest_stage0"
+    },
+    "facing=north,left=false,open=true,open_stage=1,paired=false": {
+      "model": "baus:block/gold_chest_stage0"
+    },
+    "facing=north,left=false,open=true,open_stage=2,paired=false": {
+      "model": "baus:block/gold_chest_stage0"
+    },
+    "facing=north,left=true,open=false,open_stage=0,paired=false": {
+      "model": "baus:block/gold_chest_stage0"
+    },
+    "facing=north,left=true,open=false,open_stage=1,paired=false": {
+      "model": "baus:block/gold_chest_stage0"
+    },
+    "facing=north,left=true,open=false,open_stage=2,paired=false": {
+      "model": "baus:block/gold_chest_stage0"
+    },
+    "facing=north,left=true,open=true,open_stage=0,paired=false": {
+      "model": "baus:block/gold_chest_stage0"
+    },
+    "facing=north,left=true,open=true,open_stage=1,paired=false": {
+      "model": "baus:block/gold_chest_stage0"
+    },
+    "facing=north,left=true,open=true,open_stage=2,paired=false": {
+      "model": "baus:block/gold_chest_stage0"
+    },
+    "facing=north,left=false,open=false,open_stage=0,paired=true": {
+      "model": "baus:block/gold_chest_stage0"
+    },
+    "facing=north,left=false,open=false,open_stage=1,paired=true": {
+      "model": "baus:block/gold_chest_stage0"
+    },
+    "facing=north,left=false,open=false,open_stage=2,paired=true": {
+      "model": "baus:block/gold_chest_stage0"
+    },
+    "facing=north,left=false,open=true,open_stage=0,paired=true": {
+      "model": "baus:block/gold_chest_stage0"
+    },
+    "facing=north,left=false,open=true,open_stage=1,paired=true": {
+      "model": "baus:block/gold_chest_stage0"
+    },
+    "facing=north,left=false,open=true,open_stage=2,paired=true": {
+      "model": "baus:block/gold_chest_stage0"
+    },
+    "facing=north,left=true,open=false,open_stage=0,paired=true": {
+      "model": "baus:block/gold_chest_stage0"
+    },
+    "facing=north,left=true,open=false,open_stage=1,paired=true": {
+      "model": "baus:block/gold_chest_stage0"
+    },
+    "facing=north,left=true,open=false,open_stage=2,paired=true": {
+      "model": "baus:block/gold_chest_stage0"
+    },
+    "facing=north,left=true,open=true,open_stage=0,paired=true": {
+      "model": "baus:block/gold_chest_stage0"
+    },
+    "facing=north,left=true,open=true,open_stage=1,paired=true": {
+      "model": "baus:block/gold_chest_stage0"
+    },
+    "facing=north,left=true,open=true,open_stage=2,paired=true": {
+      "model": "baus:block/gold_chest_stage0"
+    },
+    "facing=east,left=false,open=false,open_stage=0,paired=false": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 90
+    },
+    "facing=east,left=false,open=false,open_stage=1,paired=false": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 90
+    },
+    "facing=east,left=false,open=false,open_stage=2,paired=false": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 90
+    },
+    "facing=east,left=false,open=true,open_stage=0,paired=false": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 90
+    },
+    "facing=east,left=false,open=true,open_stage=1,paired=false": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 90
+    },
+    "facing=east,left=false,open=true,open_stage=2,paired=false": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 90
+    },
+    "facing=east,left=true,open=false,open_stage=0,paired=false": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 90
+    },
+    "facing=east,left=true,open=false,open_stage=1,paired=false": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 90
+    },
+    "facing=east,left=true,open=false,open_stage=2,paired=false": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 90
+    },
+    "facing=east,left=true,open=true,open_stage=0,paired=false": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 90
+    },
+    "facing=east,left=true,open=true,open_stage=1,paired=false": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 90
+    },
+    "facing=east,left=true,open=true,open_stage=2,paired=false": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 90
+    },
+    "facing=east,left=false,open=false,open_stage=0,paired=true": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 90
+    },
+    "facing=east,left=false,open=false,open_stage=1,paired=true": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 90
+    },
+    "facing=east,left=false,open=false,open_stage=2,paired=true": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 90
+    },
+    "facing=east,left=false,open=true,open_stage=0,paired=true": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 90
+    },
+    "facing=east,left=false,open=true,open_stage=1,paired=true": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 90
+    },
+    "facing=east,left=false,open=true,open_stage=2,paired=true": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 90
+    },
+    "facing=east,left=true,open=false,open_stage=0,paired=true": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 90
+    },
+    "facing=east,left=true,open=false,open_stage=1,paired=true": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 90
+    },
+    "facing=east,left=true,open=false,open_stage=2,paired=true": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 90
+    },
+    "facing=east,left=true,open=true,open_stage=0,paired=true": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 90
+    },
+    "facing=east,left=true,open=true,open_stage=1,paired=true": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 90
+    },
+    "facing=east,left=true,open=true,open_stage=2,paired=true": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 90
+    },
+    "facing=south,left=false,open=false,open_stage=0,paired=false": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 180
+    },
+    "facing=south,left=false,open=false,open_stage=1,paired=false": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 180
+    },
+    "facing=south,left=false,open=false,open_stage=2,paired=false": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 180
+    },
+    "facing=south,left=false,open=true,open_stage=0,paired=false": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 180
+    },
+    "facing=south,left=false,open=true,open_stage=1,paired=false": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 180
+    },
+    "facing=south,left=false,open=true,open_stage=2,paired=false": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 180
+    },
+    "facing=south,left=true,open=false,open_stage=0,paired=false": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 180
+    },
+    "facing=south,left=true,open=false,open_stage=1,paired=false": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 180
+    },
+    "facing=south,left=true,open=false,open_stage=2,paired=false": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 180
+    },
+    "facing=south,left=true,open=true,open_stage=0,paired=false": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 180
+    },
+    "facing=south,left=true,open=true,open_stage=1,paired=false": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 180
+    },
+    "facing=south,left=true,open=true,open_stage=2,paired=false": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 180
+    },
+    "facing=south,left=false,open=false,open_stage=0,paired=true": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 180
+    },
+    "facing=south,left=false,open=false,open_stage=1,paired=true": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 180
+    },
+    "facing=south,left=false,open=false,open_stage=2,paired=true": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 180
+    },
+    "facing=south,left=false,open=true,open_stage=0,paired=true": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 180
+    },
+    "facing=south,left=false,open=true,open_stage=1,paired=true": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 180
+    },
+    "facing=south,left=false,open=true,open_stage=2,paired=true": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 180
+    },
+    "facing=south,left=true,open=false,open_stage=0,paired=true": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 180
+    },
+    "facing=south,left=true,open=false,open_stage=1,paired=true": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 180
+    },
+    "facing=south,left=true,open=false,open_stage=2,paired=true": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 180
+    },
+    "facing=south,left=true,open=true,open_stage=0,paired=true": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 180
+    },
+    "facing=south,left=true,open=true,open_stage=1,paired=true": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 180
+    },
+    "facing=south,left=true,open=true,open_stage=2,paired=true": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 180
+    },
+    "facing=west,left=false,open=false,open_stage=0,paired=false": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 270
+    },
+    "facing=west,left=false,open=false,open_stage=1,paired=false": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 270
+    },
+    "facing=west,left=false,open=false,open_stage=2,paired=false": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 270
+    },
+    "facing=west,left=false,open=true,open_stage=0,paired=false": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 270
+    },
+    "facing=west,left=false,open=true,open_stage=1,paired=false": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 270
+    },
+    "facing=west,left=false,open=true,open_stage=2,paired=false": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 270
+    },
+    "facing=west,left=true,open=false,open_stage=0,paired=false": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 270
+    },
+    "facing=west,left=true,open=false,open_stage=1,paired=false": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 270
+    },
+    "facing=west,left=true,open=false,open_stage=2,paired=false": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 270
+    },
+    "facing=west,left=true,open=true,open_stage=0,paired=false": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 270
+    },
+    "facing=west,left=true,open=true,open_stage=1,paired=false": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 270
+    },
+    "facing=west,left=true,open=true,open_stage=2,paired=false": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 270
+    },
+    "facing=west,left=false,open=false,open_stage=0,paired=true": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 270
+    },
+    "facing=west,left=false,open=false,open_stage=1,paired=true": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 270
+    },
+    "facing=west,left=false,open=false,open_stage=2,paired=true": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 270
+    },
+    "facing=west,left=false,open=true,open_stage=0,paired=true": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 270
+    },
+    "facing=west,left=false,open=true,open_stage=1,paired=true": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 270
+    },
+    "facing=west,left=false,open=true,open_stage=2,paired=true": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 270
+    },
+    "facing=west,left=true,open=false,open_stage=0,paired=true": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 270
+    },
+    "facing=west,left=true,open=false,open_stage=1,paired=true": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 270
+    },
+    "facing=west,left=true,open=false,open_stage=2,paired=true": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 270
+    },
+    "facing=west,left=true,open=true,open_stage=0,paired=true": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 270
+    },
+    "facing=west,left=true,open=true,open_stage=1,paired=true": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 270
+    },
+    "facing=west,left=true,open=true,open_stage=2,paired=true": {
+      "model": "baus:block/gold_chest_stage0",
+      "y": 270
+    }
+  }
+}

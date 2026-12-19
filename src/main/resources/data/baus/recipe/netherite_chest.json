@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "NNN",
+    "NCN",
+    " B "
+  ],
+  "key": {
+    "N": "minecraft:netherite_ingot",
+    "C": "baus:diamond_chest",
+    "B": "minecraft:beacon"
+  },
+  "result": {
+    "id": "baus:netherite_chest"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "baus:gold_chest"
+    },
+    "title": {
+      "translate": "advancement.baus.gold"
+    },
+    "description": {
+      "translate": "advancement.baus.gold.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "get": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "baus:gold_chest"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "baus:iron"
+}

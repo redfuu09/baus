@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SES",
+    "NCN",
+    "SSS"
+  ],
+  "key": {
+    "S": "minecraft:nether_star",
+    "E": "minecraft:elytra",
+    "N": "minecraft:netherite_block",
+    "C": "baus:netherite_chest"
+  },
+  "result": {
+    "id": "baus:celestial_chest"
+  }
+}

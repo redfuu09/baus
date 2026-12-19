@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "baus:celestial_chest"
+    },
+    "title": {
+      "translate": "advancement.baus.celestial"
+    },
+    "description": {
+      "translate": "advancement.baus.celestial.desc"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "get": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "baus:celestial_chest"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "baus:netherite"
+}

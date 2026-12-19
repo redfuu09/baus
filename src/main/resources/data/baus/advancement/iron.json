@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "baus:iron_chest"
+    },
+    "title": {
+      "translate": "advancement.baus.iron"
+    },
+    "description": {
+      "translate": "advancement.baus.iron.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "parent": "baus:copper",
+  "criteria": {
+    "get": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "baus:iron_chest"
+          }
+        ]
+      }
+    }
+  }
+}

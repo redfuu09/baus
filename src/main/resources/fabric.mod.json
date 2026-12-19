@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "baus",
+  "version": "1.6.0",
+  "name": "Baus",
+  "description": "Baus em tiers: ferro, ouro, diamante, netherite e celeste.",
+  "authors": [
+    "redfu"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.redfu.baus.BausMod"
+    ],
+    "client": [
+      "com.redfu.baus.client.BausClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": ">=0.168.0+26.3"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "textures": {
+    "side": "baus:block/netherite_chest_double",
+    "front": "baus:block/netherite_chest_double_front",
+    "top": "baus:block/netherite_chest_top",
+    "particle": "baus:block/netherite_chest"
+  },
+  "elements": [
+    {
+      "from": [
+        1,
+        0,
+        1
+      ],
+      "to": [
+        15,
+        14,
+        15
+      ],
+      "faces": {
+        "north": {
+          "texture": "#front"
+        },
+        "south": {
+          "texture": "#side"
+        },
+        "east": {
+          "texture": "#side"
+        },
+        "west": {
+          "texture": "#side"
+        },
+        "up": {
+          "texture": "#top"
+        },
+        "down": {
+          "texture": "#side"
+        }
+      }
+    }
+  ]
+}

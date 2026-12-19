@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "baus:netherite_chest"
+    },
+    "title": {
+      "translate": "advancement.baus.netherite"
+    },
+    "description": {
+      "translate": "advancement.baus.netherite.desc"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "get": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "baus:netherite_chest"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "baus:diamond"
+}
